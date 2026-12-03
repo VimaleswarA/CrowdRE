@@ -25,16 +25,16 @@ In short, the study evaluates four open-source LLMs across multiple classificati
 │   └── misclassified.py
 │
 ├── dataset_gold/
-│   ├── Binary_dataset/
-│   │   ├── Energy_Safety_binary_exp.csv
-│   │   └── Health_Other_binary_exp.csv
-│   │
-│   ├── Experiment_dataset/
+├── Experiment_dataset/
 │   │   ├── Energy.csv
 │   │   ├── Entertainment.csv
 │   │   ├── Health.csv
 │   │   ├── Other.csv
 │   │   └── Safety.csv
+|   |
+│   ├── Binary_dataset/
+│   │   ├── Energy_Safety_binary_exp.csv
+│   │   └── Health_Other_binary_exp.csv
 │   │
 │   ├── Tertiary_dataset/
 │   │   ├── Entertainment_Energy_Safety_tertiary_exp.csv
@@ -110,6 +110,6 @@ Contains two datasets representing the HF1 and LF1 class combinations:
 
 Contains a single dataset covering all five application sectors:
 
-- `Health_Energy_Safety_Entertainment_Other_quinary_exp.csv` — **Quinary:** Health, Energy, Safety, Entertainment, and Other.
+- `Health_Energy_Safety_Entertainment_Other_quinary_exp.csv` - **Quinary:** Health, Energy, Safety, Entertainment, and Other.
 
 For Binary, Tertiary, and Quaternary classification, the HF1 and LF1 datasets represent different class combinations. The Quinary task covers all five application sectors and therefore has no separate HF1 and LF1 configurations. Each classification dataset contains 300 balanced requirements, with the same requirements used across the evaluated models and prompting strategies to ensure a consistent comparison.
